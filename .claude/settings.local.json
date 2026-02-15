@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm:*)",
+      "Bash(npm i:*)",
+      "Bash(npm init:*)",
+      "Bash(npx create-next-app@latest:*)"
+    ]
+  }
+}

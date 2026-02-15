@@ -16,9 +16,11 @@ app.get('/health', (_, res) => {
 });
 
 import authRoutes from './routes/auth';
+import postRoutes from './routes/posts';
 app.use('/api/auth', authRoutes);
+app.use('/api/posts', postRoutes);
 
-// Placeholder for future API routes (posts, etc.)
+// Placeholder for future API routes
 
 const server = http.createServer(app);
 const io = new SocketIOServer(server, {
